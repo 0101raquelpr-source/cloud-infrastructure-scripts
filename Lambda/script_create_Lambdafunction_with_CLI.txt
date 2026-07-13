@@ -1,0 +1,14 @@
+functionName=[ReplaceName]
+
+folderName=$functionName
+cd ~/environment/$folderName
+
+## Bundle and create the function
+zip $folderName.zip app.py
+aws lambda create-function \
+--function-name $functionName  \
+--handler app.lambda_handler \
+--runtime python3.11 \
+--role $roleArn \
+--environment Variables={TABLE_NAME=$notesTable} \
+--zip-file fileb://$folderName.zip

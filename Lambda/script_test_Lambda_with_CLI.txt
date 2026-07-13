@@ -1,0 +1,8 @@
+functionName=[ReplaceName]
+folderName=$functionName
+cd ~/environment/$folderName
+
+## Test the function with the provided test event
+aws lambda invoke \
+--function-name $functionName \
+--payload fileb://event.json response.txt
