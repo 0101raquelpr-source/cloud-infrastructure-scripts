@@ -1,0 +1,2 @@
+webpackJsonp([26],{X7zZ:function(e,t,n){"use strict";Object.defineProperty(t,"__esModule",{value:!0}),n.d(t,"amplify_container",function(){return c});var i=n("yA6W"),c=function(){function e(e){Object(i.k)(this,e)}return e.prototype.render=function(){return Object(i.i)(i.b,null,Object(i.i)("slot",null))},e}();c.style=":host{display:-ms-flexbox;display:flex;-ms-flex-align:center;align-items:center;-ms-flex-pack:center;justify-content:center;height:100vh}"}});
+//# sourceMappingURL=26.213c94d25b390ceac4c4.js.map

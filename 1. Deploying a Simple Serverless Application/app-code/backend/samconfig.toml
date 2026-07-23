@@ -1,0 +1,13 @@
+version = 0.1
+[default]
+[default.deploy]
+[default.deploy.parameters]
+stack_name = "sam-bookmark-app"
+s3_bucket = "labstack-6a232a5f-556e-42a8-8272-b6-bookmarkbucket-uh330xyeoa8o"
+s3_prefix = "sam-app"
+region = "us-west-2"
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "APIGatewayStageName=\"dev\" LambdaDeploymentRole=\"arn:aws:iam::645482901307:role/LambdaDeploymentRole\""
+
+
+
